@@ -56,3 +56,9 @@ Suggested citation: **Company Alerts, imported registration snapshot, 26 Novembe
 Company Alerts uses a business profile to assess registrations from supported sources and emails qualifying matches. It does not establish that a company wants a supplier or adviser. Review [how it works](https://getcompanyalerts.com/how-it-works), an [illustrative email](https://getcompanyalerts.com/example) and [current coverage](https://getcompanyalerts.com/coverage) before choosing whether to [try the existing free trial](https://getcompanyalerts.com/#signup).
 
 This is a static publication. No automatic update schedule or fixed number of matches is promised. For corrections, open an issue with the snapshot date and field concerned, keeping private business details out of public issues, or use [hello@getcompanyalerts.com](mailto:hello@getcompanyalerts.com).
+
+## New-company research for accountants
+
+Client-sector SIC examples, an official Companies House search routine and a reusable research note. [Open the practical search sheet](ACCOUNTANT-SEARCH-RECIPES.md), with source links and the full accountant guide.
+
+Published by the service operator. This educational resource does not alter the dated aggregate data or establish independent endorsement.
