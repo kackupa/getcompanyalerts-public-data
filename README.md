@@ -7,6 +7,7 @@ Published by [Company Alerts](https://getcompanyalerts.com/), an independent ser
 - [Find newly registered companies using official sources](https://getcompanyalerts.com/guides/find-newly-registered-companies): registration dates, activity, company identifiers and a practical review routine.
 - [Companies House Follow or new-registration discovery?](https://getcompanyalerts.com/guides/companies-house-alerts-new-companies): distinguish filing updates for a company you select from finding new incorporations.
 - [New-company research for accountants](https://getcompanyalerts.com/guides/new-company-alerts-for-accountants): a sample practice brief and evidence to check before treating a registration as relevant.
+- [New-company research for web designers](WEB-DESIGN-RESEARCH-WORKSHEET.md): a copyable agency brief and evidence table, with the [full guide](https://getcompanyalerts.com/guides/new-company-alerts-for-web-designers). A registration does not establish a website need or project budget.
 - [Country sources and date windows](COUNTRY-SOURCES.md): the source links recorded in this snapshot, with their individual cutoffs.
 - [Manual research versus alerts](https://getcompanyalerts.com/guides/manual-company-research-vs-alerts): compare the work before deciding whether a paid routine helps.
 
