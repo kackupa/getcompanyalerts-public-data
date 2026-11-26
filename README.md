@@ -4,6 +4,7 @@ Published by [Company Alerts](https://getcompanyalerts.com/), an independent ser
 
 ## Research newly registered companies
 
+- [Download the free Excel research-note template](templates/new-company-research-notes.xlsx?raw=true): separate accountant and web-designer sheets for recording official sources, relevant evidence, unknowns and a research decision. No account or macros. Keep completed copies private.
 - [Find newly registered companies using official sources](https://getcompanyalerts.com/guides/find-newly-registered-companies): registration dates, activity, company identifiers and a practical review routine.
 - [Companies House Follow or new-registration discovery?](https://getcompanyalerts.com/guides/companies-house-alerts-new-companies): distinguish filing updates for a company you select from finding new incorporations.
 - [New-company research for accountants](https://getcompanyalerts.com/guides/new-company-alerts-for-accountants): a sample practice brief and evidence to check before treating a registration as relevant.

@@ -25,6 +25,8 @@ The official form's filters are not a claim that Company Alerts offers identical
 
 ## Research note to reuse
 
+[Download the free Excel template](templates/new-company-research-notes.xlsx?raw=true) and use its Accountants sheet. Enter evidence in the amber cells and duplicate the sheet for each company. Company numbers use text formatting to preserve leading zeros. Keep completed copies private. The file contains no macros or company records.
+
 > Company number: [number]. Incorporation date: [date]. Stated activity: [activity and code]. Why it may fit our practice: [evidence]. Still unknown: [trading activity, existing adviser or other gaps]. Official record: [link]. Checked: [date].
 
 Use the note for research, not as a qualified enquiry. A public record does not establish permission to contact anyone.

@@ -16,6 +16,8 @@ Read the [official company-information guide](https://www.gov.uk/get-information
 
 ## Copy this agency research record
 
+[Download the free Excel template](templates/new-company-research-notes.xlsx?raw=true) and use its Web designers sheet. Enter evidence in the amber cells and duplicate the sheet for each company. Keep completed copies private. The file contains no macros or company records.
+
 | Field | Your evidence or unknown |
 | --- | --- |
 | Official company name and number | [record] |
