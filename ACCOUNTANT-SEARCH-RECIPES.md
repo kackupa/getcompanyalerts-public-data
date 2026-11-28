@@ -31,7 +31,7 @@ The official form's filters are not a claim that Company Alerts offers identical
 
 Use the note for research, not as a qualified enquiry. A public record does not establish permission to contact anyone.
 
-Read the [full accountant research guide](https://getcompanyalerts.com/guides/new-company-alerts-for-accountants#sic-search-recipes), check [source coverage](https://getcompanyalerts.com/coverage) and the [illustrative email](https://getcompanyalerts.com/example), or [try matching for your practice](https://getcompanyalerts.com/#signup). Seven days free, no card required; £9.99, €9.99 or US$9.99 per month afterwards if you choose to subscribe. Registries differ in fields, publication schedules and coverage. Matches are research prompts, not verified buying intent.
+Read the [full accountant research guide](https://getcompanyalerts.com/guides/new-company-alerts-for-accountants#sic-search-recipes), check [source coverage](https://getcompanyalerts.com/coverage) and the [illustrative email](https://getcompanyalerts.com/example), or [try matching for your practice](https://getcompanyalerts.com/#signup). Seven days free, no card required; US$5, €5 or £5 per month afterwards if you choose to subscribe. Registries differ in fields, publication schedules and coverage. Matches are research prompts, not verified buying intent.
 
 This resource does not change the aggregate snapshots, their country-specific cutoffs or their source licences.
 
