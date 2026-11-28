@@ -2,6 +2,10 @@
 
 Published by [Company Alerts](https://getcompanyalerts.com/), an independent service that matches newly registered companies to a business profile. This repository provides dated aggregate import counts and free research resources. It is a first-party publication, not an official register or independent product review.
 
+## For an accountancy practice
+
+Start with the [accountant search recipes](ACCOUNTANT-SEARCH-RECIPES.md): choose a client-sector SIC code, repeat an official incorporation-date search and keep a research note. The [full accountant guide](https://getcompanyalerts.com/guides/new-company-alerts-for-accountants) explains the checks and matching option. A company registration is a reason to research a business, not evidence that it wants an accountant.
+
 ## Research newly registered companies
 
 - [Download the free Excel research-note template](templates/new-company-research-notes.xlsx?raw=true): separate accountant and web-designer sheets for recording official sources, relevant evidence, unknowns and a research decision. No account or macros. Keep completed copies private.
